@@ -6,119 +6,119 @@
   "iframeUrl": "/game/index.html",
 
   "seo": {
-    "title": "Bridge Race Online – Free Casual Game, No Download",
-    "description": "Play Bridge Race free in your browser — collect planks, outrun rivals, and build your way to the finish line. No download, no account. Fast casual fun for all ages.",
-    "keywords": ["Bridge Race", "Bridge Race online", "free casual game browser", "bridge building game online", "play Bridge Race no download", "easy browser game free", "casual racing game"]
+    "title": "Bridge Race – Free Casual Game Online | No Download",
+    "description": "Play Bridge Race free in your browser — collect planks, build your path, and race to the top. Easy controls, short sessions. No download or account needed.",
+    "keywords": ["Bridge Race", "Bridge Race online", "free casual game browser", "bridge building race game", "play Bridge Race no download", "online running game free", "casual browser race game"]
   },
 
   "homepage": {
-    "heroHeadline": "Bridge Race — Free Casual Browser Game Online",
-    "heroSubtitle": "Grab planks, build bridges, and race to the top. Fast, fun, and free — no download required.",
-    "lede": "Bridge Race is a free browser casual game where you collect coloured planks, build bridges across gaps, and race to beat your rivals to the finish line. One-touch controls and short levels make it instantly accessible for any age. No download, no account — open the Play page and start racing.",
+    "heroHeadline": "Bridge Race — Free Browser Casual Game, No Download",
+    "heroSubtitle": "Collect planks, lay your path, and race to the finish. Simple controls, instant fun, no account needed.",
+    "lede": "Bridge Race is a free browser casual game where you sprint across a multi-level arena, pick up coloured planks, and lay them down to build a bridge — all while competitors try to do the same. First to the top wins. Pick it up in seconds, play in short bursts, and come back as often as you like.",
     "stats": [
-      { "value": "50+",  "label": "Levels to Conquer" },
-      { "value": "3",    "label": "Rival Runners Per Race" },
-      { "value": "0",    "label": "Downloads Needed" },
-      { "value": "100%", "label": "Free Forever" }
+      { "value": "50+", "label": "Race Levels" },
+      { "value": "4",   "label": "Players Per Race" },
+      { "value": "0",   "label": "Downloads Needed" },
+      { "value": "100%","label": "Free Forever" }
     ],
     "about": {
       "kicker": "What is Bridge Race?",
-      "headline": "The casual race game where collecting smarter beats running faster.",
-      "paragraph1": "Bridge Race puts you in a colourful arena where planks of your team colour are scattered across the floor. Collect them by running over them, then carry your stack to an unfinished bridge and place them down to build your crossing. The player who builds and crosses bridges the fastest reaches the podium first — but rivals are collecting the same colours, so competition is immediate and constant.",
-      "paragraph2": "Bridge Race loads instantly in your browser on any device. No installation, no account, no purchase required. Head to the Play page and join your first race immediately."
+      "headline": "The casual race game that rewards quick thinking over quick reflexes.",
+      "paragraph1": "Bridge Race drops you into a colourful arena where planks of your team colour are scattered across each floor. Sprint to collect them, then lay them down on the shared bridge structure to build your path to the next level. Competitors collect their own colour simultaneously — whoever reaches the top floor first wins the round. The game is short, readable, and satisfying from the very first race.",
+      "paragraph2": "Bridge Race runs directly in your browser with no installation required. Mouse, keyboard, or touch controls all work — the interface scales cleanly to any screen size. Sessions typically run two to four minutes per race, making it a natural fit for short breaks. The mechanics are immediately understandable but reward small tactical decisions around plank routing and managing opponents."
     },
     "howToPlay": {
-      "headline": "Collect, build, and race — all controlled with a single finger.",
-      "subheading": "Speed matters, but collecting smarter than your rivals matters more."
+      "headline": "Collect planks, build your bridge, reach the top.",
+      "subheading": "The mechanics are simple from the first race. What you learn quickly is where to spend your time most efficiently."
     },
     "steps": [
-      { "icon": "folder",       "title": "Open the Game",         "desc": "Navigate to the Play page. Bridge Race loads directly in your browser — no installation needed on desktop, tablet, or smartphone." },
-      { "icon": "eye",          "title": "Spot Your Colour",      "desc": "Each run assigns you a colour. Scan the arena for planks matching your colour — these are the only ones that count toward your bridge." },
-      { "icon": "refresh",      "title": "Collect and Stack",     "desc": "Run over planks to automatically pick them up. Your character stacks them as they collect. The more planks you carry, the faster your bridge grows." },
-      { "icon": "puzzle",       "title": "Build the Bridge",      "desc": "Carry your stack to an unfinished section of bridge and run across it. Planks are placed automatically as you move forward over the gap." },
-      { "icon": "check-circle", "title": "Reach the Podium",      "desc": "Complete all bridge sections before your rivals and sprint to the finish platform. Podium position determines your score for the level." }
+      { "icon": "folder",       "title": "Open the Game",           "desc": "Navigate to the Play page. Bridge Race loads in your browser without any download or account. The first race begins automatically once the game has loaded." },
+      { "icon": "eye",          "title": "Read the Arena",          "desc": "Look at the arena floor before moving. Identify where your team's coloured planks are scattered and plan the most efficient collection path. Planks in dense clusters are higher priority than distant singles." },
+      { "icon": "refresh",      "title": "Collect and Place Planks","desc": "Sprint over your coloured planks to collect them automatically — you carry a stack as you run. Move to the bridge construction zone and the planks lay down onto your section automatically." },
+      { "icon": "puzzle",       "title": "Advance Through Floors",  "desc": "Once your bridge section is complete, you advance to the next floor. Each floor has more planks and tighter competition. Reach the top floor first to win the race." },
+      { "icon": "check-circle", "title": "Race Again",              "desc": "Win or lose, the next race begins quickly. New arena layout, fresh plank distribution. Each race is a standalone event — every race is a clean start." }
     ],
     "categories": [
-      { "name": "Newcomer",     "icon": "star",   "color": "#10b981", "bg": "#d1fae5", "img": "/level-thumbs/category-1.webp" },
-      { "name": "Runner",       "icon": "target", "color": "#3b82f6", "bg": "#dbeafe", "img": "/level-thumbs/category-2.webp" },
-      { "name": "Builder",      "icon": "zap",    "color": "#f59e0b", "bg": "#fef3c7", "img": "/level-thumbs/category-3.webp" },
-      { "name": "Racer",        "icon": "trophy", "color": "#8b5cf6", "bg": "#ede9fe", "img": "/level-thumbs/category-4.webp" },
-      { "name": "Champion",     "icon": "crown",  "color": "#ef4444", "bg": "#fee2e2", "img": "/level-thumbs/category-5.webp" }
+      { "name": "Warm-Up",    "icon": "star",   "color": "#10b981", "bg": "#d1fae5", "img": "/level-thumbs/category-1.webp" },
+      { "name": "Sprint",     "icon": "target", "color": "#3b82f6", "bg": "#dbeafe", "img": "/level-thumbs/category-2.webp" },
+      { "name": "Competitor", "icon": "zap",    "color": "#f59e0b", "bg": "#fef3c7", "img": "/level-thumbs/category-3.webp" },
+      { "name": "Racer",      "icon": "trophy", "color": "#8b5cf6", "bg": "#ede9fe", "img": "/level-thumbs/category-4.webp" },
+      { "name": "Champion",   "icon": "crown",  "color": "#ef4444", "bg": "#fee2e2", "img": "/level-thumbs/category-5.webp" }
     ],
     "features": [
-      { "icon": "bolt",   "title": "Instant Action",              "desc": "Bridge Race loads and starts immediately in any modern browser. No tutorial screens, no waiting — the race begins the moment you open the Play page." },
-      { "icon": "target", "title": "Easy to Learn, Hard to Master","desc": "One-touch swipe controls mean anyone can play in seconds. But collecting efficiently, avoiding rivals, and timing bridge placements correctly separates good players from great ones." },
-      { "icon": "device", "title": "Plays on Any Device",         "desc": "Bridge Race is fully optimised for both touch screens and mouse controls. Play on smartphone, tablet, or desktop without any adjustment to settings." },
-      { "icon": "image",  "title": "Bright, Colourful Visuals",   "desc": "Clean 3D graphics with vivid team colours make it immediately clear where your planks are and how your rivals are positioned. Fast-paced but always readable." },
-      { "icon": "shield", "title": "Safe for All Ages",           "desc": "No in-app purchases, no chat features, no advertising targeting children. Bridge Race is appropriate for family play and safe for younger players." },
-      { "icon": "music",  "title": "Upbeat Sound Design",         "desc": "A lively soundtrack and satisfying plank-collecting audio cues keep the energy high during races. Sound can be toggled if playing in a shared space." }
+      { "icon": "bolt",   "title": "Instant Browser Launch",   "desc": "Bridge Race loads in any modern browser within seconds. No download, no account — open the Play page and the first race starts immediately." },
+      { "icon": "target", "title": "Short, Satisfying Races",  "desc": "Each Bridge Race round takes two to four minutes. The format rewards short sessions — one race feels complete, but it's easy to play five in a row." },
+      { "icon": "device", "title": "Any Device",               "desc": "Bridge Race works on desktop, tablet, and smartphone. Mouse, keyboard, and touch controls all function correctly — no separate mobile build required." },
+      { "icon": "image",  "title": "Clean Visual Design",      "desc": "Arenas use bold team colours and clear plank indicators so the game state is always instantly readable. You always know where your planks are and how far ahead or behind you are." },
+      { "icon": "shield", "title": "Safe for All Ages",        "desc": "Bridge Race has no in-app purchases, no chat features, and no advertising targeting children. The competitive racing theme involves no violence or mature content." },
+      { "icon": "music",  "title": "Upbeat Audio Feedback",    "desc": "Sound cues for collecting planks, advancing floors, and winning races provide clear, satisfying feedback. Audio can be muted without affecting gameplay for quiet environments." }
     ],
     "faq": [
-      { "q": "What is Bridge Race?",             "a": "Bridge Race is a free casual browser game. You collect coloured planks scattered across an arena, carry them to unfinished bridge sections, and build your crossing faster than rival players. The first to complete all bridges and reach the podium wins the level." },
-      { "q": "Is Bridge Race free?",             "a": "Yes — Bridge Race is 100% free to play, with no in-app purchases, no premium tiers, and no locked content." },
-      { "q": "Does Bridge Race work on mobile?", "a": "Yes. Bridge Race is fully touch-optimised and works in any modern mobile browser without requiring an app download." },
-      { "q": "How many levels are there?",       "a": "Bridge Race features over 50 levels with increasing arena complexity, rival behaviour, and bridge layouts. New challenges are introduced progressively throughout the game." },
-      { "q": "Is Bridge Race safe for kids?",    "a": "Yes. Bridge Race contains no in-app purchases, no social features, no chat, and no child-targeted advertising. The gameplay content is appropriate for all ages." },
-      { "q": "Do I need an account?",            "a": "No account is required. Open the Play page and your first race begins immediately — no registration, no login." }
+      { "q": "What is Bridge Race?",             "a": "Bridge Race is a free browser casual game where you collect coloured planks and build a bridge to race competitors to the top floor of an arena. Each race lasts two to four minutes and requires no account or download." },
+      { "q": "Is Bridge Race free?",             "a": "Yes — Bridge Race is completely free to play, with no paywalls, premium tiers, or in-app purchases." },
+      { "q": "Does Bridge Race work on mobile?", "a": "Yes. Bridge Race is fully touch-responsive and runs in any modern mobile browser without requiring a download or app install." },
+      { "q": "How many levels are there?",       "a": "Bridge Race features 50+ race levels with progressively larger arenas and more competitive opponents. New layouts keep the experience varied as you advance." },
+      { "q": "Is Bridge Race safe for kids?",    "a": "Yes. Bridge Race has no chat features, no in-app purchases, and no advertising targeting children. The racing content is appropriate for all ages." },
+      { "q": "Do I need an account?",            "a": "No account is ever required. Navigate to the Play page and the first race starts immediately — no registration, no login." }
     ],
     "cta": {
-      "headline": "The planks are waiting. Build faster than your rivals.",
-      "subtext": "No download, no signup. Open Bridge Race in your browser and start your first race right now."
+      "headline": "First to the top wins — your race starts now.",
+      "subtext": "No download, no signup. Open Bridge Race in your browser and start your first race."
     }
   },
 
   "playPage": {
-    "howItWorksSubtitle": "Three steps to your first Bridge Race podium finish",
+    "howItWorksSubtitle": "Three steps to your first Bridge Race win",
     "steps": [
-      { "title": "Find Your Colour Planks",  "desc": "Each race assigns you a team colour. Sprint toward planks of that colour to pick them up automatically. The more you collect in one run, the fewer trips between the collection area and your bridge." },
-      { "title": "Build Your Bridge Fast",   "desc": "Carry your plank stack to the unfinished bridge section. Your character lays planks as it moves across the gap. Larger stacks build bridges faster — prioritise collecting over cautious positioning." },
-      { "title": "Sprint to the Podium",     "desc": "Once your bridge sections are complete, race to the finish platform ahead of your rivals. Podium position affects your level score and unlocks progression. First place wins; anything less means a faster strategy is needed next time." }
+      { "title": "Open the Game",        "desc": "Visit the Play page. Bridge Race loads in your browser instantly — no download, no account. The arena layout and competitor positions are visible from the start." },
+      { "title": "Collect Your Planks",  "desc": "Sprint across the arena to collect planks matching your team colour. You carry a stack as you move — bring them to the bridge zone to lay them down and build your section upward." },
+      { "title": "Reach the Top",        "desc": "Each completed floor advances you upward. The first player to build to the top floor wins the race. Every race resets with a fresh layout — there's always another one to play." }
     ]
   },
 
   "faqPage": {
     "items": [
-      { "q": "Is Bridge Race really free?",          "a": "Yes. Bridge Race is completely free to play with no subscriptions, no in-app purchases, and no paywalls." },
-      { "q": "What devices can I play on?",          "a": "Bridge Race works on any device with a modern browser — desktop, laptop, tablet, or smartphone. No download or installation is required." },
-      { "q": "How does the game work?",              "a": "Each level takes place in a colourful arena scattered with planks. You control a character assigned a team colour. Run over matching planks to collect them, carry your stack to an unfinished bridge, and build your crossing by running over the gap. The first player to complete their bridges and reach the podium wins the level." },
-      { "q": "How many levels are there?",           "a": "Bridge Race features over 50 progressively challenging levels. Arena size, number of rivals, and bridge complexity all increase as you advance." },
-      { "q": "Can I play offline?",                  "a": "Bridge Race requires an internet connection to initially load. Once loaded, gameplay runs smoothly without significant ongoing data use." },
-      { "q": "Is my progress saved?",                "a": "Level progress is stored locally in your browser on the same device. Clearing browser data or switching devices will reset your progress." },
-      { "q": "Is Bridge Race safe for children?",    "a": "Yes. Bridge Race contains no graphic content, no social chat, no in-app purchases, and no advertising targeting children. The game is appropriate for all ages." },
-      { "q": "Do I need to create an account?",      "a": "No account is ever needed. Navigate to the Play page and begin your first race immediately." }
+      { "q": "Is Bridge Race really free?",         "a": "Yes. Bridge Race is completely free to play, with no subscriptions, no in-app purchases, and no hidden premium features." },
+      { "q": "What devices can I play on?",         "a": "Bridge Race works in any modern browser on desktop, laptop, tablet, or smartphone. No download is required — open the Play page and the race starts immediately." },
+      { "q": "How does the game work?",             "a": "Bridge Race puts multiple players in an arena filled with coloured planks. Each player collects their colour's planks and lays them on a shared bridge to build upward. The first player to build to the top floor wins. Races take two to four minutes and reset to a fresh arena immediately after." },
+      { "q": "How many levels are there?",          "a": "Bridge Race features 50+ race levels. Arenas increase in size and competitor speed as levels progress, keeping the challenge fresh throughout." },
+      { "q": "Can I play offline?",                 "a": "Bridge Race requires an internet connection to load. Once the game is running, it performs well on standard connections without significant ongoing data requirements." },
+      { "q": "Is my progress saved?",              "a": "Level progress is stored locally in your browser on the same device. Clearing browser data will reset saved progress." },
+      { "q": "Is Bridge Race safe for children?",   "a": "Yes. Bridge Race contains no violent content, no social chat features, no in-app purchases, and no advertising targeting children. The racing format is appropriate for all ages." },
+      { "q": "Do I need to create an account?",     "a": "No account is ever required. Open the Play page and the first race begins immediately." }
     ]
   },
 
   "howToPlayPage": {
-    "intro": "Bridge Race is a casual racing game with one core loop: collect coloured planks from the arena floor, carry them to unfinished bridge sections, and build your crossings faster than rival players. The controls reduce to a single swipe or mouse drag — movement is the only input required. Skill enters through route selection, plank prioritisation, and timing the transition between collecting and building. Players who collect large stacks before heading to the bridge complete crossings faster than those who make multiple small trips. Understanding this efficiency principle is the key to consistent podium finishes.",
+    "intro": "Bridge Race is a casual race game built around one clear loop: collect your coloured planks from the arena floor, carry them to the bridge zone, and lay them down to build your path to the next level. The first player to reach the top floor wins. The mechanics are visible and understandable from the first seconds of the first race, but the game rewards players who read the arena efficiently and make fast routing decisions under competitive pressure.",
     "steps": [
-      { "title": "Collect Your Colour Efficiently", "desc": "At the start of each race, identify where the largest concentrations of your team-colour planks are located. Sprint to the densest cluster first. Running through groups of planks in a single path collects far more than circling individually scattered ones. Aim to build a stack of eight or more before heading to the bridge." },
-      { "title": "Build in a Single Crossing",      "desc": "Once your stack is large, head directly to the bridge. Run continuously across the gap without stopping — your character places planks automatically as it moves. A full stack of twelve or more planks can complete an entire bridge section in one crossing, eliminating the need for a return trip to collect more." },
-      { "title": "Beat Rivals to the Podium",       "desc": "As your final bridge section completes, sprint immediately toward the finish platform. Rivals who finish building before you will reach the podium first — maintaining speed during the final sprint matters as much as efficient building. If you are behind on bridges, prioritise collecting over running distance to catch up quickly." }
+      { "title": "Read the Arena Before Moving", "desc": "At the start of each race, spend one second identifying where your coloured planks are distributed. Dense clusters near the bridge zone are higher priority than distant single planks. Knowing where to go first saves multiple seconds per floor — those seconds decide close races." },
+      { "title": "Collect in Efficient Paths",   "desc": "Move through plank clusters in a single sweep rather than zigzagging between individual planks. Your character collects planks automatically when running over them, so a clean sweep gathers more planks per second than a scattered approach." },
+      { "title": "Prioritise the Bridge Zone",   "desc": "Once your stack is full, go directly to the bridge zone. A full stack deposited advances your bridge immediately. Carrying more planks than your stack allows wastes movement — deposit and return for the next load." }
     ],
     "mechanic": {
-      "title": "Stack-Based Bridge Building",
-      "desc": "The central mechanic of Bridge Race is the relationship between stack size and bridge completion speed. Each plank in your stack fills one section of the bridge gap as you cross it. A larger stack fills more sections per crossing — a player with a stack of fifteen needs one crossing to finish a bridge, while a player making trips of five needs three crossings for the same gap. This means the fastest players are not necessarily the quickest runners; they are the most efficient collectors who maximise each trip between plank collection and bridge construction."
+      "title": "Plank Collection and Placement",
+      "desc": "Running over planks matching your colour adds them to your carried stack automatically. Running into the bridge zone deposits your stack onto your bridge section, advancing it vertically. The number of planks required per floor increases with each level. Understanding this economy — planks per load, loads per floor — lets experienced players estimate how many collection trips are needed and allocate movement time accordingly."
     },
-    "difficultyProgression": "Bridge Race begins with short arenas, small gaps, and passive rivals who collect slowly. Early levels are deliberately easy — they teach the core collect-and-build loop without competitive pressure. From level ten onward, arenas expand, bridge sections lengthen, and rivals become more aggressive in collecting and route-blocking. By the mid-game, rivals actively compete for the same plank clusters, forcing players to plan collection routes rather than simply running toward the nearest planks. Later levels introduce multiple bridge sections of varying lengths, requiring players to manage stack allocation between bridges rather than committing a full stack to a single crossing.",
+    "difficultyProgression": "Bridge Race's difficulty increases through two mechanisms: arena size and competitor speed. Early levels have compact arenas with planks concentrated near the centre and slow AI competitors, giving new players time to learn the collect-and-place loop without pressure. From level 10 onwards, arenas expand, plank distribution becomes less clustered, and AI competitors move faster and collect more efficiently. Advanced levels introduce layouts where the optimal collection path isn't obvious at a glance, requiring genuine route-planning at the start of each race to stay competitive.",
     "tips": [
-      { "title": "Prioritise Large Plank Clusters",  "desc": "At the start of each race, scan the entire arena before committing to a direction. Plank clusters vary in size — a cluster of twelve planks in the far corner of the arena is worth more than three clusters of four planks scattered nearby. The extra running distance to a large cluster is almost always offset by the reduced number of collection trips needed. Route planning at the start of each race is the highest-value strategic action available." },
-      { "title": "Do Not Make Small Bridge Trips",   "desc": "Crossing the bridge with a stack of three or four planks wastes time on the return trip to collect more. Hold off on building until your stack reaches at least eight planks. This requires discipline when rivals are already building, but a single large crossing consistently outperforms multiple small ones in total time. The exception: if you have no choice but a small stack, build anyway — a partial bridge is better than no bridge while rivals advance." },
-      { "title": "Block Rival Collection Routes",    "desc": "In competitive levels, your rivals collect the same colour planks you do. Running through a plank cluster before a rival reaches it denies them resources and reduces their stack size. When rivals are ahead on building, intercepting their collection route is an effective catch-up strategy — slowing their bridge progress while improving yours. This blocking tactic is most useful in the mid-game before your final bridge is started." },
-      { "title": "Build the Longest Bridge First",   "desc": "On levels with multiple bridge sections, identify the longest gap before racing begins. Building the longest bridge first — which requires the most planks — while your stack is freshest and rivals are still collecting allows you to complete the hardest crossing during the least competitive phase of the race. Shorter bridges can be completed with smaller stacks later, when rival pressure is higher." },
-      { "title": "Sprint on the Final Bridge",       "desc": "Many Bridge Race races are decided by the sprint to the finish platform after the last bridge is complete. Do not decelerate after placing the final plank. The moment your crossing is done, straighten your path toward the podium and maintain maximum speed. A one-second advantage in bridge completion can become a podium position if followed immediately by an uninterrupted sprint to the finish." }
+      { "title": "Prioritise Clusters Over Singles",    "desc": "A cluster of six planks close together is worth far more per second of movement than six individual planks spread across the arena. Scan for dense groups at the start of each floor and go there first. This single habit produces more consistent wins than any other technique in Bridge Race." },
+      { "title": "Watch Your Competitors",              "desc": "Glance at competitor positions briefly at the start of each floor. If a competitor is heading to the same cluster as you, it's often faster to go to a different cluster. Split routes avoid contested areas and ensure you're always collecting rather than competing for the same planks." },
+      { "title": "Don't Overfill Your Stack",          "desc": "There's a maximum stack size in Bridge Race. When your stack indicator is full, head directly to the bridge zone. Depositing a full stack and returning for the next load is more efficient than continuing to run over planks you can't carry." },
+      { "title": "Use Opponents' Planks Strategically","desc": "Some Bridge Race versions allow you to collect opponents' planks to slow their progress. If a competitor's plank pile is between you and your destination, running over it removes planks from their bridge and adds time to their rebuild. This tactic is most effective on the final floor when the margin is smallest." },
+      { "title": "Start the Final Floor Aggressively", "desc": "The final floor determines the race winner. If you arrive with a plank lead, move directly and consistently — collect the nearest cluster, deposit, collect the next, deposit. Clean execution on the final floor outperforms clever manoeuvring. The player who deposits the most planks fastest almost always wins." }
     ]
   },
 
   "blog": {
-    "headline": "Guides &amp; Strategy",
-    "subheading": "Race tips, building strategies, and casual game guides for Bridge Race players at every level.",
-    "introParagraph": "Whether you are starting your first race or trying to reach the podium consistently in later levels, these guides cover the collection efficiency, bridge-building tactics, and casual game design principles that make Bridge Race worth mastering. All advice is grounded in actual level structure and rival behaviour.",
+    "headline": "Guides &amp; Tips",
+    "subheading": "Race strategies, routing tips, and everything you need to reach the top of every Bridge Race arena.",
+    "introParagraph": "Whether you're playing your first race or looking to win more consistently, these guides cover the mechanics, tactics, and decision-making that make Bridge Race click. Every article is written with real gameplay in mind.",
     "posts": [
       {
         "slug": "getting-started",
         "title": "Getting Started with Bridge Race: A Complete Beginner's Guide",
-        "excerpt": "New to Bridge Race? This guide explains the plank collection system, how bridge-building works, and what to focus on in your first few races.",
+        "excerpt": "New to Bridge Race? This guide explains the arena, the plank system, and how to win your first race in under five minutes.",
         "category": "Guide",
         "readTime": "5 min read",
         "date": "2026-01-01",
@@ -127,28 +127,28 @@
           {
             "heading": "What Is Bridge Race?",
             "paragraphs": [
-              "Bridge Race is a casual browser racing game. Each level places you in a colourful arena alongside rival characters. Planks in your team colour are scattered across the floor — run over them to collect them automatically. Carry your plank stack to unfinished bridge sections and run across the gap to build your crossing. The first player to complete all their bridges and reach the finish podium wins.",
-              "The controls are intentionally simple: drag left or right to steer your character. There are no jump buttons, attack inputs, or complex mechanics. Skill comes from route decisions — where to collect, when to build, and how to position yourself ahead of rivals."
+              "Bridge Race is a casual browser game where up to four players race to build a bridge to the top of a multi-floor arena. Each player has a team colour. Planks of that colour are scattered across each floor. Sprint over them to collect them, carry them to the bridge zone, and lay them down to build your section upward. First to the top wins.",
+              "Every race is self-contained — it starts, runs for two to four minutes, and ends with a clear winner. The simplicity is deliberate. Bridge Race is the kind of game you understand in the first thirty seconds and return to between other activities."
             ]
           },
           {
             "heading": "How to Open the Game",
             "paragraphs": [
-              "Navigate to the Play page on this site. Bridge Race loads directly in your browser — desktop, tablet, or smartphone — without any download or account. The game begins immediately after loading, placing you into the first level.",
-              "Level progress is saved automatically in your browser. If you close and reopen the game on the same device, you resume from where you left off. No registration or login is ever required."
+              "Navigate to the Play page on this site. Bridge Race loads directly in your browser — desktop, tablet, and smartphone all work without any download. There's no account required and no loading screen between races.",
+              "Controls are minimal: move your character with mouse, keyboard, or touch input depending on your device. The game adapts to your input method automatically. Your team colour and the arena layout are displayed immediately when the race begins."
             ]
           },
           {
             "heading": "Your First Five Minutes",
             "paragraphs": [
-              "In your first level, focus entirely on the collect-and-build loop without worrying about rivals. Run toward the largest cluster of your colour planks, collect as many as possible in a single path, then carry your stack directly to the bridge. Run continuously across the gap to lay planks automatically. Repeat until the bridge is complete, then sprint to the podium.",
-              "Once you understand the basic loop, start observing rival behaviour. Rivals collect planks of different colours, but they occupy the same space — running through an area a rival is heading toward can intercept their route. From level five onward, rival positioning matters as much as your own collection efficiency."
+              "In your first race, focus on learning the collect-and-place loop rather than winning. Sprint over a cluster of your coloured planks, hear the collection sound, then run to the bridge zone and watch your section grow. That sequence is the entire game — your job in early races is to execute it efficiently.",
+              "Don't worry about opponents in your first few races. Learn where planks typically appear and how many loads it takes to complete a floor. Once that rhythm feels natural, start paying attention to competitor positions and making routing decisions. Winning follows from efficient collection."
             ]
           },
           {
-            "heading": "Ready to Play?",
+            "heading": "Ready to Race?",
             "paragraphs": [
-              "Head to the Play page, steer toward the largest plank cluster of your colour, and start building. The first few levels are forgiving enough to experiment with different approaches. Bridge Race's casual structure means there is no permanent failure — every race restarts quickly if you do not reach the podium."
+              "Head to the Play page and focus on collecting planks in clusters rather than singles. You'll complete your first floor within a minute and understand the full game within three. From there, it's about getting faster and smarter."
             ]
           }
         ]
@@ -156,38 +156,38 @@
       {
         "slug": "tips-and-tricks",
         "title": "Top Tips & Tricks for Bridge Race",
-        "excerpt": "These Bridge Race strategies consistently produce podium finishes in competitive levels. Apply them from your next race.",
+        "excerpt": "These Bridge Race strategies help you win more consistently and handle tougher opponents in advanced levels.",
         "category": "Strategy",
         "readTime": "7 min read",
         "date": "2026-01-05",
         "icon": "💡",
         "sections": [
           {
-            "heading": "Scan the Arena Before Moving",
+            "heading": "Scan Before You Sprint",
             "paragraphs": [
-              "The two seconds you spend scanning the arena at the start of a race determine your collection efficiency for the entire level. Plank clusters vary dramatically in size — the largest cluster is always the highest-value first destination. Players who sprint immediately toward the nearest planks often end up collecting less total material than those who cross the arena to reach a larger cluster first.",
-              "Also note rival starting positions. If two rivals start near the same large cluster, the competition for that cluster will be fierce — an alternative cluster slightly farther away may yield more planks if rivals are too busy contesting the close one."
+              "The single most impactful habit in Bridge Race is taking one second to scan the arena before moving at the start of each floor. Identify the largest plank clusters, their distance from the bridge zone, and which clusters competitors are likely to target first. A well-planned first move outperforms faster reflexes.",
+              "Players who move immediately without scanning often spend early seconds chasing distant singles or competing with opponents for the same cluster. Players who scan briefly start each floor with a clear efficient route — the difference compounds across multiple floors."
             ]
           },
           {
-            "heading": "Build Big Stacks Before Crossing",
+            "heading": "Prioritise the Bridge Zone",
             "paragraphs": [
-              "The single most impactful efficiency improvement in Bridge Race is increasing average stack size before crossing the bridge. Each crossing takes time regardless of stack size — the difference between crossing with four planks and crossing with twelve planks is not the crossing time but the number of crossings required. Twelve planks in one crossing versus three crossings of four each eliminates two return trips to the collection area.",
-              "Set a personal rule: do not cross the bridge with fewer than eight planks unless you are competing for a specific strategic reason. Holding this standard consistently will reduce your average completion time more than any other single adjustment."
+              "New players often continue collecting planks after their stack is full. This is the most common mistake in Bridge Race. Once carrying the maximum load, the bridge zone is the only productive destination — every second spent collecting beyond capacity is wasted movement.",
+              "Develop the habit of checking your stack indicator as you collect. When it reaches capacity, redirect immediately to the bridge zone regardless of your position. Deposit your stack and return for the next load. This rhythm — collect to capacity, deposit, repeat — is the foundation of efficient Bridge Race play."
             ]
           },
           {
-            "heading": "Use Route Interception Strategically",
+            "heading": "Adapt Your Route by Floor",
             "paragraphs": [
-              "In competitive levels, rivals collect the same colour planks you do. Running through a plank cluster immediately before a rival reaches it removes those planks from their path. Used deliberately, route interception denies rivals the resources they need to build quickly — slowing their bridge completion while you build uncontested.",
-              "The ideal interception opportunity: a rival is approaching a cluster from one direction, and you can reach it from a perpendicular angle. You collect the planks, continue to the bridge, and the rival must reroute to a less efficient cluster. Do not chase rivals across the arena for this — only intercept when the route naturally crosses your efficient collection path."
+              "Plank distribution changes between floors in advanced levels. A cluster that was conveniently placed on floor one may not appear on floor two. At the start of each new floor, treat it as a fresh scan — don't assume the same route that worked below will be optimal above.",
+              "Advanced players mentally reset their pathing at each floor transition. This prevents the common error of running to a familiar location and finding it empty, then having to re-route under time pressure."
             ]
           },
           {
-            "heading": "Sprint the Entire Final Phase",
+            "heading": "Win the Final Floor",
             "paragraphs": [
-              "Many Bridge Race races are decided in the five seconds after the last plank is placed. Players who slow down when their bridge is nearly complete — adjusting direction, hesitating on the final gap — lose podium positions to rivals who maintain full speed.",
-              "Treat bridge completion as the signal to accelerate, not to relax. The moment your crossing is finished, the only remaining task is reaching the podium before anyone else. A direct, high-speed line to the finish platform is the only valid strategy at this point. Any deviation or deceleration is a concession of podium position."
+              "In close races, the final floor is where the result is decided. If you arrive at the final floor with a plank lead, move directly and consistently — collect the nearest cluster, deposit, repeat. Clean execution wins close finals; avoid complicated tactics when you're ahead.",
+              "If you arrive behind on the final floor, look for large opponent plank clusters you can collect before they do. Collecting an opponent's planks simultaneously depletes their bridge progress and boosts yours. High-variance, but the correct play when the alternative is a certain loss."
             ]
           }
         ]
@@ -195,7 +195,7 @@
       {
         "slug": "game-benefits",
         "title": "The Cognitive Benefits of Playing Bridge Race",
-        "excerpt": "Casual games are more cognitively active than they appear. Here is what playing Bridge Race actually does for attention, planning, and stress.",
+        "excerpt": "Casual race games train spatial reasoning and fast decision-making in ways most people don't expect. Here is what research shows.",
         "category": "Science",
         "readTime": "6 min read",
         "date": "2026-01-10",
@@ -204,29 +204,29 @@
           {
             "heading": "Games and the Brain",
             "paragraphs": [
-              "Casual games with spatial navigation and route-planning components engage the hippocampus — the brain region responsible for spatial memory and navigation — alongside the prefrontal cortex, which handles short-horizon planning decisions. Bridge Race specifically activates these systems through its route-selection mechanic: players must continuously assess relative plank positions, rival locations, and bridge progress to make optimal movement decisions.",
-              "This type of dynamic spatial planning, even in a simple casual format, produces measurable improvements in spatial working memory with regular play. Research on casual game engagement consistently finds that navigation-based games provide greater cognitive benefit than passive media consumption, even in short sessions."
+              "Casual racing games engage spatial processing, working memory, and rapid decision-making simultaneously. Bridge Race specifically requires players to build a mental map of plank locations, maintain awareness of competitor positions, and execute efficient movement routes — all in real time under competitive pressure.",
+              "Research on casual games consistently shows improvements in visuospatial reasoning among regular players. The specific skill Bridge Race trains — rapid route optimisation within a spatial environment — is directly analogous to navigational and spatial planning tasks that appear in everyday problem-solving."
             ]
           },
           {
-            "heading": "Attention and Quick Decision-Making",
+            "heading": "Decision-Making Under Pressure",
             "paragraphs": [
-              "Bridge Race's fast pace demands continuous attention switching: from plank collection to rival monitoring to bridge status to final sprint. This rapid reorientation of attention — shifting focus between multiple task-relevant elements on a short timescale — directly exercises the executive attention network.",
-              "Regular engagement with fast-paced casual games has been associated with improved attention switching performance in both children and adults. The ability to quickly redirect focus without losing track of peripheral information is a transferable skill with direct applications in academic and professional multitasking contexts."
+              "Every floor of Bridge Race presents a micro-decision problem: which cluster is most efficient to collect first, given current competitor positions and stack capacity? Players who process this question quickly and accurately consistently outperform those who rely on instinctive movement.",
+              "The short time horizon of each decision trains rapid situational appraisal — a cognitive skill with applications in any time-constrained decision context. Games requiring fast, repeated decision-making show measurable improvements in decision latency among regular players."
             ]
           },
           {
-            "heading": "Stress Relief Through Accessible Play",
+            "heading": "Stress Relief Through Achievable Goals",
             "paragraphs": [
-              "Casual games are uniquely effective at stress relief because they demand just enough attention to displace anxious thoughts without requiring the sustained cognitive load of complex games. Bridge Race occupies the brain's goal-directed attention systems fully enough to interrupt rumination, while the short session length and forgiving restart design prevent the frustration of difficult games.",
-              "The immediate visual feedback of planks collecting and bridges growing produces small, frequent dopamine releases — a reward structure that sustains engagement without the compulsive escalation patterns of score-based games. Players can stop at any natural level completion without the feeling of leaving something unresolved."
+              "Bridge Race's two-to-four-minute race format matches the brain's reward processing timeline. Each race provides a clear, achievable goal with definite resolution — the race ends with a visible outcome. This structure supports healthy dopamine release, unlike games with indefinite goals that create compulsive engagement patterns.",
+              "The casual genre's forgiving difficulty curve means most sessions feel productive. Players who don't win still complete floors, develop routes, and see progress. This combination of achievable challenge and positive feedback makes Bridge Race effective for stress relief in short sessions."
             ]
           },
           {
             "heading": "Safe Screen Time",
             "paragraphs": [
-              "Bridge Race's casual format makes it one of the most parent-appropriate game choices available in the browser gaming space. Sessions are naturally bounded by level completion. The game contains no graphic content, no social features, no in-app purchases, and no advertising targeting children.",
-              "The spatial planning and attention-management requirements mean cognitive engagement is genuine throughout a session. Unlike passive content, every second of Bridge Race play involves active decision-making. This combination of accessibility, safety, and genuine mental engagement makes it appropriate for both younger players and adults seeking a brief, low-pressure mental break."
+              "Bridge Race requires active spatial attention and decision-making throughout each race. There is no passive state — movement and collection require constant engagement, categorising it as active rather than passive screen time.",
+              "The game contains no advertising, no social pressure mechanics, and no in-app purchase structures. Sessions end when the race ends — no algorithmic escalation extends play time against the player's interest. This structure naturally supports healthy screen time boundaries."
             ]
           }
         ]
@@ -234,38 +234,38 @@
       {
         "slug": "how-to-improve",
         "title": "How to Get Better at Bridge Race",
-        "excerpt": "Improvement at Bridge Race comes from collection efficiency and route discipline. Here is the concrete path to consistent podium finishes.",
+        "excerpt": "Consistent Bridge Race improvement comes from faster scanning, better route efficiency, and learning floor-specific plank layouts.",
         "category": "Strategy",
         "readTime": "8 min read",
         "date": "2026-01-15",
         "icon": "📈",
         "sections": [
           {
-            "heading": "Measure Your Collection Efficiency",
+            "heading": "Develop Route Efficiency",
             "paragraphs": [
-              "After any race where you did not reach first place, identify the moment you fell behind. Was it during initial collection — too many small trips to the bridge? Was it during building — running across the bridge with insufficient planks? Was it during the final sprint — hesitating at the last bridge section? Each failure point has a specific correction.",
-              "Collection inefficiency — multiple small trips where one large trip would have sufficed — is the most common cause of podium losses in Bridge Race. The correction is straightforward: do not cross the bridge until your stack reaches a minimum threshold. Set that threshold at ten planks and enforce it consistently until podium finishes become the norm."
+              "The gap between average and strong Bridge Race players is almost entirely route efficiency. Strong players collect more planks per unit of movement because their paths sweep through clusters rather than zigzagging between singles. Measuring your efficiency is simple: count how many loads it takes to complete a floor, then actively try to reduce that number over several sessions.",
+              "Efficient routing requires training yourself to identify plank clusters visually at the start of each floor before your first step. The scan takes under a second when practised. Players who never develop this habit remain reactive — chasing the nearest available plank rather than the most productive destination."
             ]
           },
           {
-            "heading": "Learn Each Level's Plank Distribution",
+            "heading": "Study Opponent Patterns",
             "paragraphs": [
-              "Bridge Race levels have fixed plank distributions — the same clusters appear in the same positions every time a level is replayed. On a level where you consistently finish second or third, replay it with the specific intention of mapping the largest plank clusters before racing begins. Knowing that the largest cluster is always in the far-left corner of the arena fundamentally changes your opening sprint decision.",
-              "This knowledge accumulates quickly. By level twenty, experienced players know the layout of every level they have played and make their route decision before the race begins rather than reacting to what they see. Pre-planned routes eliminate the scanning time that costs podium positions in competitive levels."
+              "In Bridge Race, AI opponents follow relatively consistent behavioural patterns that experienced players learn to predict. Most AI competitors prioritise the nearest available planks without accounting for cluster density. Understanding this means you can often predict which area they'll move to and route around it rather than competing directly.",
+              "Watch two or three races specifically to observe opponent behaviour rather than trying to win. Notice which areas they avoid, how quickly their stacks fill, and where they tend to deposit. This observational session typically produces a meaningful improvement in the following races."
             ]
           },
           {
-            "heading": "Develop a Consistent Route Pattern",
+            "heading": "Memorise Level Layouts",
             "paragraphs": [
-              "The most efficient Bridge Race players develop a consistent collection route rather than improvising each race. A standard route might be: sprint to the largest cluster first, collect along a curved path that sweeps up secondary clusters en route, then head directly to the bridge without backtracking.",
-              "Building a consistent route means your movement becomes automatic — you spend less cognitive effort on navigation and more on monitoring rival positions and bridge status. This freed attention allows you to identify and execute interception opportunities that you would miss if your movement were entirely improvised."
+              "Bridge Race levels are not randomly generated — each level has a fixed plank distribution that repeats when you replay it. Players who replay the same level multiple times build a mental model of where the best clusters appear on each floor, eliminating the scan delay entirely.",
+              "Layout memorisation develops naturally through regular play. After ten or fifteen races on the same level, the best cluster positions become intuitive. Floor transitions become faster because you know where you're heading before you arrive."
             ]
           },
           {
-            "heading": "Replay Difficult Levels With One Variable Changed",
+            "heading": "Execute Clean Final Floors",
             "paragraphs": [
-              "On levels where consistent podium placement is elusive, change exactly one variable between attempts: start in a different direction, target a different initial cluster, or delay building until your stack is larger. Changing one variable at a time makes it possible to identify which element of your approach is causing the loss.",
-              "Random variation between attempts — changing everything at once — makes it impossible to diagnose what worked and what did not. Deliberate single-variable testing is slower but produces usable information. Most stubborn levels in Bridge Race have one specific collection route that outperforms the others; systematic testing finds it within four or five attempts."
+              "Most Bridge Race losses happen on the final floor. The final floor concentrates competitive pressure — all players are close to the top and small efficiency gaps determine the winner. Players who lose the final floor after leading through earlier floors typically made one of two errors: overcomplicating their route while ahead, or failing to adapt when a competitor made an unexpected move.",
+              "Practise the final floor specifically by replaying any level where you lost despite leading earlier. Identify the exact decision point where the race changed and determine the correct response. Final-floor execution is learnable through focused post-race analysis, even in a casual game."
             ]
           }
         ]
@@ -273,7 +273,7 @@
       {
         "slug": "parents-guide",
         "title": "Bridge Race for Kids: A Parent's Complete Guide",
-        "excerpt": "A guide for parents on Bridge Race — what the game involves, what skills it builds, and why it is safe for children to play.",
+        "excerpt": "A guide for parents on Bridge Race — what the game involves, the skills it builds, and why it is safe for children.",
         "category": "Family",
         "readTime": "6 min read",
         "date": "2026-01-20",
@@ -282,29 +282,29 @@
           {
             "heading": "Is Bridge Race Safe for Children?",
             "paragraphs": [
-              "Bridge Race is fully safe for players of all ages. The browser version contains no in-app purchases, no social chat features, no advertising targeting children, and no links to external content. Children access the game without any account — no registration, no email address, and no personal data collection of any kind.",
-              "The game is self-contained with no multiplayer communication and no connection to social platforms. Rivals in Bridge Race are computer-controlled characters — there is no online multiplayer component that would expose children to other players."
+              "Bridge Race is fully safe for players of all ages. The browser version contains no in-app purchases, no advertising targeting children, no social chat features, and no external links. Children access the game anonymously — no account registration, no email address, and no personal data collection.",
+              "The visual content is colourful and cartoon-like. The competitive theme involves racing and building — there is no violence, no mature content, and no communication with strangers. Bridge Race is appropriate for unsupervised play from early primary school age."
             ]
           },
           {
             "heading": "What Will My Child Learn?",
             "paragraphs": [
-              "Bridge Race builds spatial reasoning and short-term planning in a format that children find naturally engaging. Deciding which plank cluster to collect first, how many to carry before crossing the bridge, and when to prioritise building over collecting are all practical planning decisions made rapidly under mild competitive pressure.",
-              "The route-planning element also develops an early form of resource management thinking: understanding that a larger upfront investment (collecting more planks) produces a better outcome (fewer bridge trips) is a direct analogue to planning and efficiency concepts children encounter in school mathematics and project work."
+              "Bridge Race builds spatial reasoning — the ability to read an environment, identify efficient paths, and execute movement under time pressure. This skill underpins navigation, geometry, and many engineering-adjacent areas of school learning. Children who play routing and collection games regularly tend to perform better on spatial reasoning tasks in academic testing.",
+              "The game also trains prioritisation under pressure. Each floor presents multiple collection options simultaneously and rewards children who evaluate and choose the best option quickly. This rapid multi-option assessment is a transferable thinking skill relevant to test-taking and project planning."
             ]
           },
           {
             "heading": "Tips for Healthy Screen Time",
             "paragraphs": [
-              "Bridge Race is structured around discrete levels that provide natural stopping points. Each level takes two to five minutes to complete, making session limits easy to enforce. Unlike open-ended games that continue indefinitely, Bridge Race offers clear completion signals — the podium result screen is a natural moment to close the game.",
-              "Consider setting a level-based limit rather than a time limit: two or three levels per session gives a child a clear, achievable goal with a defined endpoint. This structure teaches children to engage with games in a goal-directed way rather than playing until they are pulled away. The game contains no in-app purchases or mechanisms designed to extend sessions beyond the child's natural interest."
+              "Bridge Race's race format naturally supports session limits. Each race runs two to four minutes and has a clear ending — the winner is declared and the screen resets. This structure makes it easy to agree on a two or three race session limit, because each race has a definite conclusion that feels like a natural stopping point.",
+              "Consider asking your child to explain their route plan before each race starts. Questions like 'where are you going to collect first?' develop explicit strategic thinking and turn a casual game session into an active reasoning exercise. The low stakes make this kind of coaching conversation feel natural rather than pressured."
             ]
           },
           {
             "heading": "COPPA Compliance",
             "paragraphs": [
-              "Bridge Race does not collect personal information from any user, including children under 13. No registration is required, no user data is stored beyond local browser progress information, and no tracking occurs across sessions or devices.",
-              "There are no advertisements, no social features, no external links, and no in-app purchase mechanisms. The game content involves a colourful, cartoon-style racing theme with no violence or age-inappropriate content. Bridge Race operates in full compliance with COPPA requirements and is appropriate for unsupervised play by children of all ages."
+              "Bridge Race does not collect personal information from any user, including children under 13. No registration is required, and no user data is stored beyond local browser information that clears automatically.",
+              "There are no advertisements, no social features, no external links, and no in-app purchase mechanisms in the browser version. The game operates as a self-contained racing experience with no data practices that raise COPPA concerns. It is appropriate for classroom and unsupervised home use."
             ]
           }
         ]
